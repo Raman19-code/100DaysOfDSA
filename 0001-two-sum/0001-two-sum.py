@@ -1,10 +1,9 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
         mp={}
-        for i ,num in enumerate(nums):
-            more=target-num
-            if more in mp:
-                return [mp[more],i]
-            mp[num]=i
+        for i in range(len(nums)):
+            if target-nums[i] in mp:
+                return [mp[target-nums[i]],i]
+            mp[nums[i]]=i
         return []
         
