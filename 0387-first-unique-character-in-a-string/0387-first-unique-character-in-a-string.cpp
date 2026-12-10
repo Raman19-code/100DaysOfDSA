@@ -6,13 +6,14 @@ public:
         {
             mp[s[i]]++;
         }
-        for(int i=0;i<s.size();i++)
+       for(int i=0;i<s.size();i++)
+       {
+        if(mp[s[i]]==1)
         {
-            if(mp[s[i]]==1)
-            {
-                return i;
-            }
+            return i;
         }
-        return -1;
+       }
+       return -1;
+        
     }
 };
