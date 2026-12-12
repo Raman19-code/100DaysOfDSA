@@ -5,7 +5,7 @@ public:
         vector<int>upper(26,0);
         for(int i=0;i<s.size();i++)
         {
-            if(s[i]>='a' && s[i]<='z')
+            if(s[i]>='a'&& s[i]<='z')
             {
                 lower[s[i]-'a']++;
             }
@@ -14,20 +14,8 @@ public:
                 upper[s[i]-'A']++;
             }
         }
-        int odd=0;
         int count=0;
-        for(int i=0;i<26;i++)
-        {
-            if(lower[i]%2==0)
-            {
-                count+=lower[i];
-            }
-            else
-            {
-                count+=lower[i]-1;
-                odd=1;
-            }
-        }
+        int odd=0;
         for(int i=0;i<26;i++)
         {
             if(upper[i]%2==0)
@@ -40,6 +28,19 @@ public:
                 odd=1;
             }
         }
+            for(int i=0;i<26;i++)
+            {
+            if(lower[i]%2==0)
+            {
+                count+=lower[i];
+            }
+            else
+            {
+                count+=lower[i]-1;
+                odd=1;
+            }
+        }
         return count+odd;
+
     }
 };
