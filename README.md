@@ -85,6 +85,7 @@
 | [2465-number-of-distinct-averages](https://github.com/Raman19-code/100DaysOfDSA/tree/master/2465-number-of-distinct-averages) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3843-first-element-with-unique-frequency](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3843-first-element-with-unique-frequency) |
 | [3866-first-unique-even-element](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3866-first-unique-even-element) |
@@ -197,6 +198,7 @@
 | [2413-smallest-even-multiple](https://github.com/Raman19-code/100DaysOfDSA/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Raman19-code/100DaysOfDSA/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Dynamic Programming
@@ -289,6 +291,7 @@
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/Raman19-code/100DaysOfDSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2465-number-of-distinct-averages](https://github.com/Raman19-code/100DaysOfDSA/tree/master/2465-number-of-distinct-averages) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -360,6 +363,7 @@
 | [0680-valid-palindrome-ii](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0680-valid-palindrome-ii) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/Raman19-code/100DaysOfDSA/tree/master/2645-minimum-additions-to-make-valid-string) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
