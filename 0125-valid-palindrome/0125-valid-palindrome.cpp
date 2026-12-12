@@ -1,10 +1,10 @@
 class Solution {
 public:
-bool isAlphaNumeric(char ch)
+bool isAlphaNumeric(char &c)
 {
-    if((ch>='A' && ch<='Z')||
-    (ch>='a'&& ch<='z')||
-    (ch>='0' && ch<='9'))
+    if((c>='a'&& c<='z')||
+    (c>='A'&& c<='Z')||
+    (c>='0'&& c<='9'))
     {
         return true;
     }
@@ -21,21 +21,22 @@ bool isAlphaNumeric(char ch)
                 i++;
                 continue;
             }
-           else if(!isAlphaNumeric(s[j]))
+            else if(!isAlphaNumeric(s[j]))
             {
                 j--;
                 continue;
             }
-            else{
-            if(tolower(s[i])!=tolower(s[j]))
+            else
             {
-                return false;
-            }
-            i++;
-            j--;
+                if(tolower(s[i])!=tolower(s[j]))
+                {
+                    return false;
+                }
+                i++;
+                j--;
             }
         }
-        return true;
+         return true;
         
     }
 };
