@@ -8,9 +8,9 @@ public:
             int sum=numbers[i]+numbers[j];
             if(sum==target)
             {
-                return{i+1,j+1};
+                return {i+1,j+1};
             }
-             else if(sum<target)
+            else if(sum<target)
             {
                 i++;
             }
@@ -19,8 +19,7 @@ public:
                 j--;
             }
         }
-        return {};
-
+        return {-1,-1};
         
     }
 };
