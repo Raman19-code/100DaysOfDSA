@@ -8,10 +8,9 @@ public:
         string ans="";
         while(i<m && j<n)
         {
-           ans+=word1[i];
-           ans+=word2[j];
+            ans=ans+word1[i]+word2[j];
             i++;
-            j++;           
+            j++;
         }
         while(i<m)
         {
@@ -20,10 +19,9 @@ public:
         }
         while(j<n)
         {
-           ans+=word2[j];
-           j++;
+            ans+=word2[j];
+            j++;
         }
         return ans;
-        
     }
 };
