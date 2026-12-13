@@ -419,6 +419,7 @@
 | [0627-swap-sex-of-employees](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0627-swap-sex-of-employees) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1068-product-sales-analysis-i](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1068-product-sales-analysis-i) |
+| [1075-project-employees-i](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1148-article-views-i) |
 | [1179-reformat-department-table](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1179-reformat-department-table) |
 | [1251-average-selling-price](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1251-average-selling-price) |
