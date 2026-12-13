@@ -421,6 +421,7 @@
 | [1068-product-sales-analysis-i](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1148-article-views-i) |
 | [1179-reformat-department-table](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1179-reformat-department-table) |
+| [1251-average-selling-price](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
