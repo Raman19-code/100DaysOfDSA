@@ -184,6 +184,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -218,6 +219,7 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0231-power-of-two) |
 | [0486-predict-the-winner](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0509-fibonacci-number) |
 ## Game Theory
@@ -263,6 +265,7 @@
 | [0190-reverse-bits](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0222-count-complete-tree-nodes) |
+| [0231-power-of-two](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0268-missing-number) |
 | [0832-flipping-an-image](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0832-flipping-an-image) |
 | [2351-first-letter-to-appear-twice](https://github.com/Raman19-code/100DaysOfDSA/tree/master/2351-first-letter-to-appear-twice) |
