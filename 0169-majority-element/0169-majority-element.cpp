@@ -7,14 +7,14 @@ public:
         {
             mp[nums[i]]++;
         }
-        for (auto it:mp)
+        int ans=0;
+        for(auto it:mp)
         {
-            if (it.second>n/2)
+            if(it.second>n/2)
             {
-                return it.first;
+                ans=it.first;
             }
         }
-        return -1;
-        
+        return ans;
     }
 };
