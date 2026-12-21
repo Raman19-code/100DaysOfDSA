@@ -8,10 +8,9 @@ public:
             {
                 nums[unique]=nums[i];
                 unique++;
-            }
 
+            }
         }
         return unique;
-        
     }
 };
