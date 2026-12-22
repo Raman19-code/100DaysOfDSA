@@ -441,6 +441,7 @@
 | [1683-invalid-tweets](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1683-invalid-tweets) |
 | [1693-daily-leads-and-partners](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1693-daily-leads-and-partners) |
 | [1729-find-followers-count](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1729-find-followers-count) |
+| [1741-find-total-time-spent-by-each-employee](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1873-calculate-special-bonus) |
 | [1965-employees-with-missing-information](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1965-employees-with-missing-information) |
