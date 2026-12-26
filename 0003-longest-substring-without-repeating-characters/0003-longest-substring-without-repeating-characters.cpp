@@ -1,9 +1,9 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        int left=0;
+        unordered_map<char,int>mp;
         int ans=0;
-        unordered_map<int,int>mp;
+        int left=0;
         for(int right=0;right<s.size();right++)
         {
             mp[s[right]]++;
@@ -12,8 +12,9 @@ public:
                 mp[s[left]]--;
                 left++;
             }
-            ans=max(right-left+1,ans);
+            ans=max(ans,right-left+1);
         }
         return ans;
+        
     }
 };
