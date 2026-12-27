@@ -180,6 +180,7 @@
 | [2460-apply-operations-to-an-array](https://github.com/Raman19-code/100DaysOfDSA/tree/master/2460-apply-operations-to-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -209,6 +210,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -358,6 +360,7 @@
 | [3136-valid-word](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3136-valid-word) |
 | [3498-reverse-degree-of-a-string](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Raman19-code/100DaysOfDSA/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
