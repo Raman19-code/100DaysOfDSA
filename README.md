@@ -452,6 +452,7 @@
 | [1741-find-total-time-spent-by-each-employee](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1873-calculate-special-bonus) |
+| [1934-confirmation-rate](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1934-confirmation-rate) |
 | [1965-employees-with-missing-information](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1965-employees-with-missing-information) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Prefix Sum
