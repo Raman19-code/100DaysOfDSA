@@ -1,6 +1,7 @@
 # Write your MySQL query statement below
 SELECT e.name,b.bonus
-from Employee e
-LEFT JOIN Bonus b
+FROM Employee e
+LEFT JOIN  Bonus b
 ON e.empId=b.empId
-WHERE b.bonus<1000 or b.bonus IS NULL;
+WHERE b.empID is NULL or
+b.bonus<1000;
