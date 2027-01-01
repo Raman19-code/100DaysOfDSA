@@ -263,6 +263,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0704-binary-search) |
@@ -665,4 +666,8 @@
 | [0701-insert-into-a-binary-search-tree](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Raman19-code/100DaysOfDSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
