@@ -451,6 +451,7 @@
 | [1148-article-views-i](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1148-article-views-i) |
 | [1164-product-price-at-a-given-date](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1164-product-price-at-a-given-date) |
 | [1179-reformat-department-table](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1179-reformat-department-table) |
+| [1211-queries-quality-and-percentage](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Raman19-code/100DaysOfDSA/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
